@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiddlefern Games</title>
+<meta name="description" content="Fiddlefern Games makes calm, cozy puzzle games for phones.">
+<style>
+  :root {
+    --bg: #f9f3e6; --card: #fffdf7; --ink: #3d3a33; --muted: #6f6758; --line: #e5d6b9;
+    --accent: #2f7fa0; --fern: #5f8f45;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #23201b; --card: #2c2822; --ink: #f1ead6; --muted: #bdb39d; --line: #463f33; --accent: #7cc3e0; --fern: #9cc77f; color-scheme: dark; }
+  }
+  html { background: var(--bg); }
+  body { margin: 0; padding: 48px 16px 64px; color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+  header svg { width: 56px; height: 56px; flex: none; }
+  h1 { font-size: 32px; line-height: 1.15; margin: 0; }
+  .tag { color: var(--muted); margin: 2px 0 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 22px 24px; margin-bottom: 18px; }
+  h2 { font-size: 22px; margin: 0 0 6px; }
+  p { margin: 0 0 10px; }
+  a { color: var(--accent); }
+  ul { margin: 6px 0 0; padding-left: 20px; }
+  footer { color: var(--muted); font-size: 15px; margin-top: 28px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <!-- a fiddlehead: a young fern frond curled into a spiral -->
+    <svg viewBox="0 0 56 56" aria-hidden="true">
+      <path d="M28 52 C28 40 30 32 34 26 C40 18 38 8 29 8 C21 8 18 16 23 20 C27 23 31 19 28 16"
+        fill="none" stroke="var(--fern)" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M30 36 C36 36 40 33 42 29 M29 44 C23 44 19 41 17 37" fill="none" stroke="var(--fern)" stroke-width="3.5" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <h1>Fiddlefern Games</h1>
+      <p class="tag">Calm, cozy puzzle games for phones.</p>
+    </div>
+  </header>
+
+  <section class="card">
+    <h2>Rill</h2>
+    <p>Turn the tiles, guide the water and bring a sleepy garden into bloom. A relaxing puzzle game with no timers and no pressure. Coming soon to Google Play.</p>
+    <ul>
+      <li><a href="rill/privacy/">Rill privacy policy</a></li>
+    </ul>
+  </section>
+
+  <footer>Contact: <a href="mailto:fiddleferngames@gmail.com">fiddleferngames@gmail.com</a></footer>
+</main>
+</body>
+</html>
